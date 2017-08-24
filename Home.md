@@ -1,7 +1,3 @@
-# Home
-
-***
-
 ![](https://www.spigotmc.org/attachments/header-png.274574/)
 
 1. ## What is AlphaLibary?
