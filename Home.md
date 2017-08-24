@@ -1,29 +1,11 @@
-# Welcome to the AlphaLibary wiki!
+# Home
 
 ***
 
-## Examples
+![](https://www.spigotmc.org/attachments/header-png.274574/)
 
-### [Arena](https://gist.github.com/AlphaHelixDev/573a3aac80134c69e0979dc8a08288c5)
-### [Command](https://gist.github.com/AlphaHelixDev/c20ecd79e8d2b4b480e889f95a78806d)
-### [Countdown]
-### [Events]
-### [FakeAPI]
-### [File]
-### [Inventory]
-### [Itembuilder]
-### [Kits]
-### [Listener]
-### [MySQL]
-### [Actionbar]
-### [Titles]
-### [Tablist]
-### [ReflectionUtil]
-### [Scoreboard]
-### [Spectator]
-### [Status]
-### [Team]
-### [Utils]
-### [UUIDFetcher]
-
-***
+1. ## What is AlphaLibary?
+2. ## What is it for?
+3. ## What does it require?
+4. ## What does it offer?
+5. ## Link?
