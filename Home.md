@@ -1,7 +1,5 @@
 ![](https://www.spigotmc.org/attachments/header-png.274574/)
 
-1. ## What is AlphaLibary?
-2. ## What is it for?
-3. ## What does it require?
-4. ## What does it offer?
-5. ## Link?
+1. ## [Spigot](https://www.spigotmc.org/resources/alphalibary-1-12.39798/)
+
+2. ## [Twitter](https://twitter.com/WhoIsAlphaHelix)
