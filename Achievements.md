@@ -28,4 +28,6 @@ The icon is used to display the Achievement inside a gui.
 
 The description is used as a help for the player, to achieve the Achievement.
 
+If you want to store the players achievements you should take a look [here](https://github.com/AlphaHelixDev/AlphaLibary/wiki/File-Management) or [here](https://github.com/AlphaHelixDev/AlphaLibary/wiki/SQL).
+
 
