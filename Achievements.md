@@ -1,25 +1,7 @@
 ## How to create a Achievement?
 
-The built-in Achievement API is very easy to use and only consits of one interface.
-
-To create a new Achievement simply create a new class and call it whatever your Achievement should be named. And let it implement the "_Achievement_" interface.
-```java
-public class TestAchievement implements Achievement {
-    @Override
-    public String getName() {
-        return null;
-    }
-
-    @Override
-    public InventoryItem getIcon() {
-        return null;
-    }
-
-    @Override
-    public List<String> getDescription() {
-        return null;
-    }
-}
+1. Implement the Minigame Module or the AlphaLibary
+2. Create a new instance of a Achievement with ```new Achievement(Name, Icon, Description)```
 ```
 
 The name is used to identify the Achievement upon all others.
