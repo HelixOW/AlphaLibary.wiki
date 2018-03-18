@@ -46,3 +46,8 @@ private SimpleDataStorage<UUID, Economy> balance;
         
         balance.removeValue("somePath"); //removes the value at the path "somePath"
     }```
+
+To establish a connection with sql2 you simply need to call this method
+```java
+SQLConnectionHandler.initialize(/*new MySQLInformationFile(JavaPlugin) or new SQLiteInformationFile(JavaPlugin)*/);
+```
