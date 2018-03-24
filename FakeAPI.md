@@ -2,9 +2,7 @@
 
 The FakeAPI is an API to create per player NPCs (Holograms, Armorstands, Mobs, and Players!). You can interact witht them just like any other NPC on the server. And they even can inflect damage and walk!
 
-To use it, simply run ```java
- FakeAPI.enable(JavaPlugin)
-```
+To use it, simply run ```FakeAPI.enable(JavaPlugin)```
 
 ## How do I spawn a Armorstand?
 
